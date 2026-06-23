@@ -17,3 +17,9 @@ Console.WriteLine($"Plataforma: {Environment.OSVersion}"); //interpolacion para 
 Console.WriteLine($".NET Version: {Environment.Version}");
 Console.WriteLine();
 Console.WriteLine("Estado: Proyecto inicializado");
+Console.WriteLine("Estructura del proyecto");
+Console.WriteLine("InventarioApp/");
+Console.WriteLine(" |-- Program.cs");
+Console.WriteLine();
+
+
